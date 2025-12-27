@@ -1,0 +1,23 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.theme-button {
+    position: fixed;
+    background-color: black;
+    color: wheat;
+    padding: 5px;
+    border-radius: 2px;
+}
+
+.themechange {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: gray;
+    /* height: 100vh; */
+}
